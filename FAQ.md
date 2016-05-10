@@ -1,4 +1,4 @@
-# FAQ
+# FAQ  
 
 **YouPloader fails to launch.**
 Create a backup of your %userprofile%\documents\YouPloader folder and delete it.
