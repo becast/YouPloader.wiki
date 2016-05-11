@@ -18,4 +18,4 @@ Delete the /lib folder, YouPloader.jar, youploader.sh and YouPloader.exe in the 
 **Downgrading YouPloader** 
 
 Download/Install the version you want to go back to. *Please not that it must be a version you had installed and at least ran once previously.*  
-Navigate to your %userprofile%\YouPloader\data\ directory and delete the data.db file. Rename the bak-*date*.db file, that corresponds to the date you updated to data.db. Now your YouPloader is downgraded.
+Navigate to your %userprofile%\YouPloader\data\ directory and delete the data.db file. Rename the bak-*date*.db file, that corresponds to the date you updated, to data.db. Now your YouPloader is downgraded.
